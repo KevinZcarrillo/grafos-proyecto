@@ -1,0 +1,116 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "name": "Centro Histórico",
+      "lat": 22.7709,
+      "lng": -102.5833,
+      "type": "origin",
+      "description": "Punto de inicio - Centro de Zacatecas"
+    },
+    {
+      "id": "B",
+      "name": "Plaza Principal",
+      "lat": 22.7729,
+      "lng": -102.5741,
+      "type": "waypoint",
+      "description": "Punto intermedio"
+    },
+    {
+      "id": "C",
+      "name": "Barrio Antiguo",
+      "lat": 22.7604,
+      "lng": -102.5688,
+      "type": "waypoint",
+      "description": "Punto intermedio"
+    },
+    {
+      "id": "D",
+      "name": "Zona Comercial",
+      "lat": 22.7476,
+      "lng": -102.5184,
+      "type": "waypoint",
+      "description": "Punto intermedio"
+    },
+    {
+      "id": "E",
+      "name": "Terminal",
+      "lat": 22.7550,
+      "lng": -102.5400,
+      "type": "destination",
+      "description": "Punto final - Terminal de transporte"
+    }
+  ],
+  "edges": [
+    {
+      "id": "AB",
+      "sourceId": "A",
+      "targetId": "B",
+      "distance": 1.2,
+      "time": 5,
+      "cost": 1.2,
+      "bidirectional": 1,
+      "label": "A-B"
+    },
+    {
+      "id": "BC",
+      "sourceId": "B",
+      "targetId": "C",
+      "distance": 2.1,
+      "time": 8,
+      "cost": 2.1,
+      "bidirectional": 1,
+      "label": "B-C"
+    },
+    {
+      "id": "CD",
+      "sourceId": "C",
+      "targetId": "D",
+      "distance": 3.5,
+      "time": 12,
+      "cost": 3.5,
+      "bidirectional": 1,
+      "label": "C-D"
+    },
+    {
+      "id": "DE",
+      "sourceId": "D",
+      "targetId": "E",
+      "distance": 2.8,
+      "time": 10,
+      "cost": 2.8,
+      "bidirectional": 1,
+      "label": "D-E"
+    },
+    {
+      "id": "AE",
+      "sourceId": "A",
+      "targetId": "E",
+      "distance": 8.5,
+      "time": 25,
+      "cost": 8.5,
+      "bidirectional": 1,
+      "label": "A-E (directo)"
+    },
+    {
+      "id": "AD",
+      "sourceId": "A",
+      "targetId": "D",
+      "distance": 6.2,
+      "time": 18,
+      "cost": 6.2,
+      "bidirectional": 1,
+      "label": "A-D"
+    },
+    {
+      "id": "BE",
+      "sourceId": "B",
+      "targetId": "E",
+      "distance": 4.5,
+      "time": 14,
+      "cost": 4.5,
+      "bidirectional": 1,
+      "label": "B-E"
+    }
+  ]
+}
